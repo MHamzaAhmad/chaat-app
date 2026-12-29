@@ -15,13 +15,13 @@ const ChatHeader = (props) => {
       }}
     >
       <Grid container justifyContent="center" alignItems="center">
-        <Grid item xs={2}>
+        <Grid size={2}>
           <Avatar
             src={`https://robohash.org/${subject?._id ?? "placeholder"}`}
             sx={{ width: 56, height: 56 }}
           />
         </Grid>
-        <Grid item xs={10}>
+        <Grid size={10}>
           <Typography color={mainColor}>{subject.name}</Typography>
         </Grid>
       </Grid>

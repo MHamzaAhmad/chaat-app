@@ -50,8 +50,7 @@ const StartNewChat = (props) => {
       >
         <Grid container>
           <Grid
-            item
-            xs={3}
+            size={3}
             sx={{
               display: "flex",
               justifyContent: "flex-start",
@@ -66,8 +65,7 @@ const StartNewChat = (props) => {
             </IconButton>
           </Grid>
           <Grid
-            item
-            xs={9}
+            size={9}
             sx={{
               display: "flex",
               justifyContent: "flex-start",

@@ -25,8 +25,7 @@ const ChatComponent = ({ data }) => {
     >
       <Grid container direction="row" sx={{ height: "86vh" }}>
         <Grid
-          item
-          xs={3}
+          size={3}
           sx={{
             borderRight: `1px solid rgba(0, 0, 0, 0.12);`,
             ...commonItemStyles,
@@ -35,8 +34,7 @@ const ChatComponent = ({ data }) => {
           <Chats />
         </Grid>
         <Grid
-          item
-          xs={9}
+          size={9}
           sx={{
             ...commonItemStyles,
           }}

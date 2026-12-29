@@ -4,6 +4,7 @@ import SignupForm from "./components/signupForm";
 import {
   Container,
   Grid,
+  Stack,
   Divider,
   Chip,
   Button,
@@ -28,42 +29,36 @@ const AuthComponent = (children) => {
         borderRadius: "0.5rem",
       }}
     >
-      <Grid container direction="column" alignItems="center" spacing={2}>
-        <Grid item>{login === true ? <LoginForm /> : <SignupForm />}</Grid>
-        <Grid item>
-          <Divider>
-            <Chip label="OR" />
-          </Divider>
-        </Grid>
-        <Grid item>
-          <Button variant="contained" fullWidth startIcon={<Google />}>
-            Sign in with Google
-          </Button>
-        </Grid>
-        <Grid item>
-          <Grid
-            container
-            direction="row"
-            alignItems="center"
-            justifyContent="center"
-            spacing={1}
-          >
-            <Grid item>
-              <Typography>
-                {" "}
-                {login
-                  ? "If you don't have an account"
-                  : "If you already have an account"}
-              </Typography>
-            </Grid>
-            <Grid item>
-              <Button onClick={toggleLogin} variant="text">
-                {!login ? "Log in" : "Sign up"}
-              </Button>
-            </Grid>
+      <Stack alignItems="center" spacing={2}>
+        {login === true ? <LoginForm /> : <SignupForm />}
+        <Divider>
+          <Chip label="OR" />
+        </Divider>
+        <Button variant="contained" fullWidth startIcon={<Google />}>
+          Sign in with Google
+        </Button>
+        <Grid
+          container
+          direction="row"
+          alignItems="center"
+          justifyContent="center"
+          spacing={1}
+        >
+          <Grid>
+            <Typography>
+              {" "}
+              {login
+                ? "If you don't have an account"
+                : "If you already have an account"}
+            </Typography>
+          </Grid>
+          <Grid>
+            <Button onClick={toggleLogin} variant="text">
+              {!login ? "Log in" : "Sign up"}
+            </Button>
           </Grid>
         </Grid>
-      </Grid>
+      </Stack>
     </Container>
   );
 };

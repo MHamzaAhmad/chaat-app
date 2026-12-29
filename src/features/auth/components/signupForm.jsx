@@ -33,7 +33,7 @@ const SignupForm = () => {
         {({ isSubmitting, errors, touched }) => (
           <Form>
             <Grid container spacing={2} justifyContent="center">
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Field
                   as={TextField}
                   id="name"
@@ -44,7 +44,7 @@ const SignupForm = () => {
                   helperText={touched.name && errors.name}
                 />
               </Grid>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Field
                   as={TextField}
                   id="email"
@@ -55,7 +55,7 @@ const SignupForm = () => {
                   helperText={touched.email && errors.email}
                 />
               </Grid>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Field
                   as={TextField}
                   id="password"
@@ -67,7 +67,7 @@ const SignupForm = () => {
                   helperText={touched.password && errors.password}
                 />
               </Grid>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Button type="submit" disabled={isSubmitting}>
                   {isSubmitting ? "Signing up" : "Signup"}
                 </Button>
