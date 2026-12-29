@@ -21,12 +21,11 @@ const Messenger = ({ user, onClick }) => {
       }}
     >
       <Grid container direction="row">
-        <Grid item xs={2}>
+        <Grid size={2}>
           <Avatar src={`https://robohash.org/${user?._id ?? "placeholder"}`} />
         </Grid>
         <Grid
-          item
-          xs={10}
+          size={10}
           sx={{
             display: "flex",
             justifyContent: "flex-start",

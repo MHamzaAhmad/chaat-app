@@ -31,7 +31,7 @@ const LoginForm = () => {
         {({ isSubmitting, errors, touched }) => (
           <Form>
             <Grid container spacing={2} justifyContent="center">
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Field
                   as={TextField}
                   id="email"
@@ -43,7 +43,7 @@ const LoginForm = () => {
                   helperText={touched.email && errors.email}
                 />
               </Grid>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Field
                   as={TextField}
                   id="password"
@@ -55,7 +55,7 @@ const LoginForm = () => {
                   helperText={touched.password && errors.password}
                 />
               </Grid>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Button type="submit" disabled={isSubmitting}>
                   {isSubmitting ? "Logging in" : "Login"}
                 </Button>

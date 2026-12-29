@@ -53,22 +53,24 @@ const ChatBox = (props) => {
               sendMessage();
             }
           }}
-          InputProps={{
-            endAdornment: (
-              <InputAdornment position="end">
-                <IconButton
-                  onClick={(e) => {
-                    sendMessage();
-                  }}
-                >
-                  <Send
-                    sx={{
-                      color: accentColor,
+          slotProps={{
+            input: {
+              endAdornment: (
+                <InputAdornment position="end">
+                  <IconButton
+                    onClick={(e) => {
+                      sendMessage();
                     }}
-                  />
-                </IconButton>
-              </InputAdornment>
-            ),
+                  >
+                    <Send
+                      sx={{
+                        color: accentColor,
+                      }}
+                    />
+                  </IconButton>
+                </InputAdornment>
+              ),
+            },
           }}
           fullWidth
         />
